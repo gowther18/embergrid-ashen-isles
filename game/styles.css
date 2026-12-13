@@ -1,0 +1,10 @@
+/* Embergrid page shell: one centred 1280x720 canvas, dark backdrop. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #14100d; color: #f3e7cf;
+  font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+#stage { min-height: 100vh; display: flex; flex-direction: column;
+  align-items: center; justify-content: center; gap: 8px; padding: 10px; }
+#board { width: min(1280px, 98vw); height: auto; aspect-ratio: 16 / 9;
+  background: #1d1712; border: 2px solid #6b4a2a; border-radius: 10px;
+  box-shadow: 0 18px 50px rgba(0, 0, 0, 0.65); cursor: pointer; }
+#fallback { margin: 0; font-size: 13px; color: #c9b48c; text-align: center; }
